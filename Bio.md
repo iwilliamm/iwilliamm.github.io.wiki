@@ -16,9 +16,10 @@ ________________________________________________________________________________
 >### Objectives 
     * Make Personal Web Layout 
     * Social Site 
-* * * ###### professional objectives
+* * * ### Professional objectives
 
     * Take over the World 
+__________________________________________________________________________________________________________
 
 Describe your Work/Volunteer/Activity/etc. experiences
 Describe your skillset(s)
