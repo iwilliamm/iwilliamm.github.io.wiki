@@ -16,7 +16,8 @@ ________________________________________________________________________________
 >### Objectives 
     * Make Personal Web Layout 
     * Social Site 
-* * * ### Professional objectives
+
+    Professional objectives
 
     * Take over the World 
 __________________________________________________________________________________________________________
