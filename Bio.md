@@ -1,11 +1,12 @@
-<html>
-<head>
-	<link rel="stylesheet" type="text/css" href="css/styles.css">
+#Bio & Resume </title>
+##Bio & Resume</h1>
+#> Resume 
 
-	<title>Bio & Resume </title>
-</head>
+># Languages
+__________________________________________________________________________________________________________
 
-<body>
-<h1>Bio & Resume</h1>
-</body>
-</html>
+*HTML
+*CSS
+*JAVA
+*JAVASCRIPT
+*SWIFT
