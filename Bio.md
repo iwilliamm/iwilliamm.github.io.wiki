@@ -1,12 +1,11 @@
-#Bio & Resume </title>
-##Bio & Resume</h1>
+# Bio & Resume
 #> Resume 
 
 ># Languages
 __________________________________________________________________________________________________________
 
-*HTML
-*CSS
-*JAVA
-*JAVASCRIPT
-*SWIFT
+* HTML
+* CSS
+* JAVA
+* JAVASCRIPT
+* SWIFT
